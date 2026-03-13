@@ -1,0 +1,76 @@
+
+body {
+    background-color: #0d0d1b; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    background-color: #1a1a2e; 
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+    text-align: center;
+    width: 350px;
+    border: 1px solid #2e2e4e;
+}
+
+h1 {
+    color: #a29bfe; 
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #8e8e9e;
+    margin-bottom: 30px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #3d3d5e;
+    border-radius: 12px;
+    background-color: #111122;
+    color: white;
+    box-sizing: border-box; 
+    outline: none;
+}
+
+input[type="text"]:focus {
+    border-color: #6c5ce7;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #5849c4; 
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #6c5ce7;
+}
+
+a {
+    color: #8e8e9e;
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: block;
+    margin-top: 25px;
+}
+
+a:hover {
+    color: #a29bfe;
+}
